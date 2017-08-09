@@ -1,4 +1,5 @@
-
+line 133 | pág 20 Trevino.pdf
+line 283 | pág 19 information and communication technology
 Inteligência Competitiva – Desafios de uma sociedade em rede.
 
 
@@ -65,18 +66,11 @@ Posicionando a fita do tempo nos dias de hoje, cada vez mais nos vemos envolvido
 Hoje em dia há uma necessidade constante, individual ou corporativa de obter/adquirir algum tipo de vantagem que permita levar avante determinadas
 ideias ou vontades sobre a(s) do(s) oponente(s).
 
-Vivemos cada vez mais num contexto global, acelerado e onde as distância se tornaram virtualmente inexistentes. Nas organizações, o sucesso depende de clientes, colaboradores, 
+Vivemos cada vez mais num contexto global, acelerado e onde as distâncias se tornaram virtualmente inexistentes. As  Nas organizações, o sucesso depende de clientes, colaboradores, 
 fornecedores e, cada vez mais, de tantos outros aspetos.
 No contexto organizacional, todos enfrentam outras organizações que oferecem produtos ou serviços similares a clientes com as mesmas pretenções. Estas "outras" organizações 
 são concorrentes cujos objetivos são os mesmos - gerar lucros, crescer e ter sucesso. Na prática, a sociedade está em guerra permanente, lutando 
 pelos mesmos recursos e territórios. O conhecimento de todo o contexto assim como a capacidade de o interpretar adequadamente são fundamentais para o sucesso das organizações.
-
-
-
-
-- Ciclo IC
-
-
 
 
 - QC: Do surgimento do conceito à sociedade atual, como se desenvolve Inteligência Competitiva tendo em conta os aspectos éticos e legais?
@@ -193,13 +187,38 @@ Fontes:
 Gestão do Conhecimento: A importância da Inovação e da Competitividade numa Organização do Século XXI
 https://estudogeral.sib.uc.pt/bitstream/10316/27216/1/MICNM_Tese_TiagoFilipeGuiomar.pdf
 
-
+________________________________________
 
 - QD1: Contributo das TI no desenvolvimento de IC nas empresas ou organizações
+[Fonte: Controversies in Competitive Intelligence: The Enduring Issues - https://books.google.de/books?id=5xG6Qxabg-MC&pg=PA123&lpg=PA123&dq=internet+advent+in+competitive+intelligence&source=bl&ots=s9zcsfamrY&sig=-BHlBYMnIwP7Mvq7bk36Z7tr8Sk&hl=en&sa=X&redir_esc=y#v=onepage&q=internet%20advent%20in%20competitive%20intelligence&f=false]
 
-A sociedade da informação 
-Com o desenvolvimento da sociedade, a necessidade de comunicação, rápida e à distância provocou uma evolução das tecnologias de informação sem
-precendentes.
+Quando no século XXI se fala em tecnologias de informação, há uma que suge quase imediatamente que é a a Internet. Com efeito, embora tendo a Internet surgido 
+na segunda metade do século passado, a sua globalização só começou quase ao virar do século.
+
+Com o advento da Internet surgiu a possibilidade de qualquer pessoa ou organização ter uma presença ou comunicar online. A possibilidade de 
+fazer parte do ambiente virtual, sem fronteiras ou necessidade de visto(1), e onde é possível comunicar através de texto, imagens, voz ou video em tempo real, 
+trouxe inúmeras vantagens das quais se destaca a possibilidade de disponibilizar e realizar negócios em qualquer parte do mundo
+sem a necessidade de presença física ou deslocação de pessoas.
+A multiplicidade e detalhe dos conteúdos publicados na rede estão não só disponíveis a custos muito 
+reduzidos (muitas vezes apenas o custo de acesso à Internet), como globalmente. (acessíveis a toda a população)
+A maior parte das organizações usa a Internet como meio de disponibilização de informação de produtos, serviços ou estratégias comerciais,
+para clientes e fornecedores a partir dos seus sítios na internet/portais corporativos.
+A escala e o âmbito das informações publicadas na rede, transformam-na num viveiro virtual de dados multidimensionais à espera de serem 
+recolhidos, analisados e transformados em inteligência - conhecimento global de uma organização, mesmo não fazendo parte dela.
+À primeira vista, a Internet aparenta ser a resposta para a produção de IC de forma eficiente dentro dos parametros que tantas vezes são impostos
+no ambiente competitivo em que hoje vivemos. Contudo, a ligação entre a capacidade de acesso à informação disponível e a capacidade de produzir 
+IC relevante, não é necessáriamente forte.
+Apesar da Internet disponibilizar múltiplas oportunidades de recolha e distribuição de informação potencialmente útil para quem publica e quem 
+a consome, a verdade é que as ameaças também são muitas.
+
+
+
+
+
+
+----------
+(1)Embora a Internet não esteja disponível em todos os locais habitados do planeta e mesmo nestes haja casos pontuais em que o acesso 
+é regulado inviabilizando a utilização livre deste recurso, entende-se, no contexto deste trabalho que o acesso à Internet é livre e Mundial.
 
 
 Para dar uma perspetiva da evolução tecnológica e do impacto que tem nas nossas vidas e da nossa perceção da realidade, apresenta-se o tempo 
@@ -226,12 +245,84 @@ Why Do Gas Station Prices Constantly Change? Blame the Algorithm
 https://www.wsj.com/articles/why-do-gas-station-prices-constantly-change-blame-the-algorithm-1494262674 
 
 
-- QD2: Qual o papel da Inteligência competitiva nos processos de decisão das empresas ou organizações?
+No âmbito tecnológico os últimos anos têm surgido importantes tecnologias que proporcionaram a massificação de criação e acesso à informação. 
+A grande evolução no desenvolvimento de hardware em geral, nomeadamente microprocessadores e sistemas de comunicação - WiFi, Bluetooth, NFC, etc.- 
+deu origem a computadores e dispositivos portáteis de custos muito reduzidos vieram facilitar o acesso ao mundo de informação online.
+Tanto cidadãos como organizações beneficiam desta facilidade de acesso à informação. Não só beneficiaram como têm contribuído para o aumento 
+de informação disponível em linha.
+
+De forma resumida, para além das informações nos sítios corporativos, há ainda na Internet:
+  - as páginas pessoais de cidadãos com opiniões, partilha de conhecimentos adquiridos ou experiência sobre os mais variados temas - pessoais e/ou profissionais;
+  - lojas online, com informação de produtos ou serviços e respetiva avaliação dos clientes;
+  - redes sociais, onde se encontram não só páginas de cidadãos individuais como de organizações;
+  - noticias, onde se incluem jornais, rádios e televisões;
+  - redes sociais profissionais onde pessoas, competências e experiências estão disponíves livremente;
+  - tradutores, que facilitam o acesso a informação em línguas que não conhecemos;
 
 
+Verifica-se então que as tecnologias de informação têm catalizado a criação, armazenamento e consulta de dados e informação cada vez mais
+disponível online.
+Redirecionando o foco para a IC, importa conhecer de que forma se desenvolve a IC para aferir como as TI podem contribuir para o seu
+desenvolvimento.
+
+
+Com base no ciclo de desenvolvimento de IC, percebe-se que uma grande parte da atenção está afeta à pesquisa e acesso a dados.
+Contudo, tendo em conta o elevado número de sitios na Internet, (e consequentemente) a quantidade de dados e alguma volatilidade nos mesmos,
+encontrar os dados mais significativos não é tarefa fácil. De forma a endereçar esta atividade, existem algumas ferramentas que permitem
+pesquisar, monitorizar, classificar, e visualizar grandes quatidades de páginas da Internet. (Chen et al., p.3)
+Algumas desta ferramentas são:
+
+Motores de busca:
+Estas ferramentas disponíveis online, têm como objetivo facilitar o acesso à informação permitindo a pesquisa da mesma sem
+que se conheça quem a possa ter ou em que parte do mundo está.
+Os motores de pesquisa podem ser generalistas como Bing, Google, Yahoo por exemplo, ou específicos para temas ou mercados como por exemplo a hotelatia (ex.: Trivago, TrippAdvisor, etc.) ou setores do estado para consulta de legislação (www.dre.pt) por exemplo.
+No caso dos motores de pesquisa específicos, é possível que, nos de âmbito comercial, seja possível serem "alimentados" com opiniões dos próprios utilizadores após o 
+usufruto do produto ou serviço. Os dados agregados pelos utilizadores irão posteriormente servir quem os queira consultar (clientes, fornecedores, concorrentes, etc.). 
+
+Outsourcing de atividades de pesquisa:
+
+
+
+[Fonte: Information and Communication Technology for Competitive Intelligence - https://books.google.de/books?id=y0i3LNsavLAC&pg=PA6&lpg=PA6&dq=it+contributes+to+competitive+intelligence&source=bl&ots=MyJ9KVSWWt&sig=HjNeVJj51EfWp-WrrxDSpT002Oo&hl=en&sa=X&redir_esc=y#v=onepage&q=it%20contributes%20to%20competitive%20intelligence&f=false]
+
+
+Não Esquecer: notícias falsas. (pessoas pagas para produção das mesmas, automatismos nas redes sociais, etc.) são uma variável importante que
+cada vez mais é necessário ter em conta no ciclo de IC.
+
+
+H1: As Tecnologias de Informação vieram ajudaram a massificar o conhecimento e com isso aumentar o espírito crítico da sociedade em geral.
+________________________________________
+
+
+- QD2: Qual o papel da Inteligência Competitiva nos processos de decisão das empresas ou organizações?
+
+Em termos organizacionais, qualquer decisão poderá ter dois resultados seja bom ou mau. Mesmo que determinada decisão não tenha tido 
+(aparentemente) qualquer resultado, considera-se que a sua inexistência deve ser classificada como mau resultado. Considerando que em
+qualquer processo de tomada de decisão é sempre investido tempo e que mesmo não produza resultados, há o custo de oportunidade perdida,
+
+conhecer-se a si mesmo
+conhecer o ambiente, adversários, oportunidades e fraquezas
+agilizar o ciclo de decisão 
+antecipar alterações de mercado (concorrência, legislação, etc.)
+
+enquadra-la na sociedade de informação e em rede
+
+
+H2: A Inteligência Competitiva permite desenvolver vantagem competitiva nas empresas ou organizações que a praticam.
+________________________________________
 
 - QD3: Qual o impacto da falta de uma política de Inteligência Competitiva nas empresas ou organizações?
 
+Recuperando o grande estratega Militar Sun Tzu referido no Enquadramento deste trabalho "Se não te conheces a ti nem ao teu inimigo, perderás 
+todos os combates". Avaliando a afirmação no contexto de que foi já elaborado nos pontos anteriores, parece claro que a falta de conhecimento
+profundo da própria organização associada ao desconhecimento do adversário representam, a curto ou médio prazo, a inviabilidade da mesma.
+As organizações sem um de IC ou defecitário estão mais expostas a potenciais ameaças não só pelo facto de não conhecerem o seu prórpio ambiente
+como pelo facto de não conhecerem os adeversários ou a sua estratégia.
+
+
+
+H3: A inexistência de uma política de Inteligência Competitiva fragiliza as empresas ou organizações relativamente a quem opere na mesma área.
+________________________________________ 
 
 
 
