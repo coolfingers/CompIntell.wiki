@@ -1,5 +1,6 @@
 line 133 | pág 20 Trevino.pdf
 line 283 | pág 19 information and communication technology
+line 360
 Inteligência Competitiva – Desafios de uma sociedade em rede.
 
 
@@ -73,8 +74,28 @@ são concorrentes cujos objetivos são os mesmos - gerar lucros, crescer e ter s
 pelos mesmos recursos e territórios. O conhecimento de todo o contexto assim como a capacidade de o interpretar adequadamente são fundamentais para o sucesso das organizações.
 
 
-- QC: Do surgimento do conceito à sociedade atual, como se desenvolve Inteligência Competitiva tendo em conta os aspectos éticos e legais?
+#O que é Inteligência Competitiva
 
+O termo é usado de forma abrangente, no entanto há essencialmente duas definições usadas consoante o(s) autor(es).
+
+1- IC é o processo ético de coleta, análise e disseminação de Inteligência precisa, relevante, específica, atempada, previsível e acionável tendo
+em conta o ambiente organizacional, concorrentes e a própria organização. (Sociedade da Inteligência Competitiva)
+
+2- IC é o processo de obtenção informação vital relativa aos mercados e concorrentes, análise dos dados e utilização dos mesmos para formular 
+estratégias com vista à obtenção de vantagem competitiva. (Yuan & Huang, 2001)
+
+Ambas referem um processo de obtenção de informação, análise e subsequente utilização (ou disseminação). Uma refere Inteligência a outra, 
+Informação dados e conhecimento. Esta indica claramente o objetivo da IC - obter vantagem competitiva - enquanto a primeira declara-o de forma 
+implícita. 
+
+Os autores referem normalmente duas razões para a obtenção de inteligência competitiva. A primeira relaciona-se com o contributo que esta dá aos 
+objetivos gerais da organização tal como melhorar a competitividade ou manter a viabilidade da organização. A segunda razão relaciona-se com 
+as atividade organizacionais necessárias para alcançar o objetivo global de nivel mais alto como tomada de decisões organizacionais 
+ou definição da estratégia a seguir. Consideramos que este segundo motivo engloba na prática o primeiro, uma vez que as decisões estratégicas
+têm que, fazer-se refletir nas questões de nível mais baixo como a competitividade ou a viabilidade da organização.
+
+
+- QC: Do surgimento do conceito à sociedade atual, como se desenvolve Inteligência Competitiva tendo em conta os aspectos éticos e legais?
 
 Tal como abordamos no capítulo Resumo histório (Enquadrameno), até ao século XIX, são inúmeros registos históricos relacionados a necessidade e desenvolvimento de superioridade de informação.
 Embora todos eles importantes, interessa para o presente documento acelerar até ao século XIX. Nas décadas de 40 a 70 deu-se início a uma era em que os 
@@ -190,18 +211,37 @@ https://estudogeral.sib.uc.pt/bitstream/10316/27216/1/MICNM_Tese_TiagoFilipeGuio
 ________________________________________
 
 - QD1: Contributo das TI no desenvolvimento de IC nas empresas ou organizações
+
+Uma questão de massificação:
+As Tecnologias de Informação têm marcado a sociedade em que vivemos a um ritmo de desenvolvimento e massificação sem precedentes. 
+De forma a apresentar uma perspetiva da rapidez de evolução tecnológica e do impacto que esta tem tido na nossa perceção da realidade, 
+apresenta-se de seguida o tempo que algumas novidades tecnológicas, demoraram a atingir 50 milhões de utilizadores:
+
+Telefone: 75 anos
+Rádio: 38 anos
+Televisão: 13 anos
+Internet: 4 anos
+Facebook: 3,5 anos
+Angry Birds (jogo): 35 dias
+
+Fonte (com foto): https://www.techworm.net/2015/03/to-reach-50-million-users-telephone-took-75-years-internet-took-4-years-angry-birds-took-only-35-days.html
+Fonte: Getting Attention - https://books.google.de/books?id=YukJBAAAQBAJ&pg=PT22&lpg=PT22&dq=computer+reach+50+million+people&source=bl&ots=UK4X29yCeR&sig=YZKUwOmes-pb0rl8d9Bj_t3Cg-I&hl=en&sa=X&redir_esc=y#v=onepage&q=computer%20reach%2050%20million%20people&f=false
+Fonte: https://medium.com/techtoday/reaching-50-million-users-the-journey-of-internet-and-non-internet-products-7a531d36f4ea
+
+A velocidade com que um produto ou serviço atinge 50 milhões de utilizadores passou de décadas para uma questão de dias.
+
 [Fonte: Controversies in Competitive Intelligence: The Enduring Issues - https://books.google.de/books?id=5xG6Qxabg-MC&pg=PA123&lpg=PA123&dq=internet+advent+in+competitive+intelligence&source=bl&ots=s9zcsfamrY&sig=-BHlBYMnIwP7Mvq7bk36Z7tr8Sk&hl=en&sa=X&redir_esc=y#v=onepage&q=internet%20advent%20in%20competitive%20intelligence&f=false]
 
-Quando no século XXI se fala em tecnologias de informação, há uma que suge quase imediatamente que é a a Internet. Com efeito, embora tendo a Internet surgido 
-na segunda metade do século passado, a sua globalização só começou quase ao virar do século.
+Quando no século XXI se fala em tecnologias de informação, há uma que suge quase imediatamente que é a Internet. Com efeito, embora tendo a Internet surgido 
+na segunda metade do século passado, a sua globalização só se efetivou quase ao virar do século.
 
 Com o advento da Internet surgiu a possibilidade de qualquer pessoa ou organização ter uma presença ou comunicar online. A possibilidade de 
 fazer parte do ambiente virtual, sem fronteiras ou necessidade de visto(1), e onde é possível comunicar através de texto, imagens, voz ou video em tempo real, 
 trouxe inúmeras vantagens das quais se destaca a possibilidade de disponibilizar e realizar negócios em qualquer parte do mundo
 sem a necessidade de presença física ou deslocação de pessoas.
-A multiplicidade e detalhe dos conteúdos publicados na rede estão não só disponíveis a custos muito 
-reduzidos (muitas vezes apenas o custo de acesso à Internet), como globalmente. (acessíveis a toda a população)
-A maior parte das organizações usa a Internet como meio de disponibilização de informação de produtos, serviços ou estratégias comerciais,
+A multiplicidade e detalhe dos conteúdos publicados na rede estão não só disponíveis a custos muito reduzidos (muitas vezes apenas o custo de 
+acesso à Internet), como globalmente. (acessíveis a toda a população)
+A maior parte das organizações usa a Internet como meio de disponibilização de informação de produtos, serviços ou estratégias comerciais (novos produtos ou serviços),
 para clientes e fornecedores a partir dos seus sítios na internet/portais corporativos.
 A escala e o âmbito das informações publicadas na rede, transformam-na num viveiro virtual de dados multidimensionais à espera de serem 
 recolhidos, analisados e transformados em inteligência - conhecimento global de uma organização, mesmo não fazendo parte dela.
@@ -209,7 +249,7 @@ recolhidos, analisados e transformados em inteligência - conhecimento global de
 no ambiente competitivo em que hoje vivemos. Contudo, a ligação entre a capacidade de acesso à informação disponível e a capacidade de produzir 
 IC relevante, não é necessáriamente forte.
 Apesar da Internet disponibilizar múltiplas oportunidades de recolha e distribuição de informação potencialmente útil para quem publica e quem 
-a consome, a verdade é que as ameaças também são muitas.
+a consome, a verdade é que as ameaças também são muitas e não devem ser negligenciadas.
 
 
 
@@ -221,35 +261,12 @@ a consome, a verdade é que as ameaças também são muitas.
 é regulado inviabilizando a utilização livre deste recurso, entende-se, no contexto deste trabalho que o acesso à Internet é livre e Mundial.
 
 
-Para dar uma perspetiva da evolução tecnológica e do impacto que tem nas nossas vidas e da nossa perceção da realidade, apresenta-se o tempo 
-necessário para atingir 50 milhões de utilizadores:
-telefone: 75 anos
-rádio: 38 anos
-televisão: 13 anos
-internet: 4 anos
-facebook: 3,5 anos
-Angry Birds (jogo): 35 dias
 
-Fonte (com foto): https://www.techworm.net/2015/03/to-reach-50-million-users-telephone-took-75-years-internet-took-4-years-angry-birds-took-only-35-days.html
-Fonte: Getting Attention - https://books.google.de/books?id=YukJBAAAQBAJ&pg=PT22&lpg=PT22&dq=computer+reach+50+million+people&source=bl&ots=UK4X29yCeR&sig=YZKUwOmes-pb0rl8d9Bj_t3Cg-I&hl=en&sa=X&redir_esc=y#v=onepage&q=computer%20reach%2050%20million%20people&f=false
-
-
-Algoritmos determinam o preço dos combustíveis a publicar para o público/utilizadores. Em simultâneo, outros algoritmos tentam proteger os 
-consumidores dos preços ajustado spelas aplicações das cadeias de distribuição / postos de combustível
-Fontes:
-http://www.itinsight.pt/news/insight/o-preco-inflacionado-da-informacao-perfeita
-http://blogs.gartner.com/andrew_white/2017/05/09/the-inflated-price-of-perfect-information/
-The Morning Ledger: To Set Prices, Stores Turn to Algorithms
-https://blogs.wsj.com/cfo/2017/05/09/the-morning-ledger-to-set-prices-stores-turn-to-algorithms/
-Why Do Gas Station Prices Constantly Change? Blame the Algorithm
-https://www.wsj.com/articles/why-do-gas-station-prices-constantly-change-blame-the-algorithm-1494262674 
-
-
-No âmbito tecnológico os últimos anos têm surgido importantes tecnologias que proporcionaram a massificação de criação e acesso à informação. 
+No âmbito tecnológico, os últimos anos têm surgido importantes tecnologias que proporcionaram a massificação de criação e acesso à informação. 
 A grande evolução no desenvolvimento de hardware em geral, nomeadamente microprocessadores e sistemas de comunicação - WiFi, Bluetooth, NFC, etc.- 
-deu origem a computadores e dispositivos portáteis de custos muito reduzidos vieram facilitar o acesso ao mundo de informação online.
-Tanto cidadãos como organizações beneficiam desta facilidade de acesso à informação. Não só beneficiaram como têm contribuído para o aumento 
-de informação disponível em linha.
+deu origem a computadores e dispositivos portáteis de custos muito reduzidos vieram facilitar o acesso ao mundo de informação online, por todos e em qualquer lugar.
+Tanto cidadãos como organizações beneficiam desta facilidade de acesso à informação. Não só beneficiaram como têm contribuído para o aumento massivo
+de informação (mais ou menos relevante) disponível em linha.
 
 De forma resumida, para além das informações nos sítios corporativos, há ainda na Internet:
   - as páginas pessoais de cidadãos com opiniões, partilha de conhecimentos adquiridos ou experiência sobre os mais variados temas - pessoais e/ou profissionais;
@@ -261,9 +278,21 @@ De forma resumida, para além das informações nos sítios corporativos, há ai
 
 
 Verifica-se então que as tecnologias de informação têm catalizado a criação, armazenamento e consulta de dados e informação cada vez mais
-disponível online.
+disponível em linha.
 Redirecionando o foco para a IC, importa conhecer de que forma se desenvolve a IC para aferir como as TI podem contribuir para o seu
 desenvolvimento.
+
+Tipicamente as Tecnologias de Informação (T.I.) fornecem aplicações de gestão para as organizações que (de forma não exaustiva e pecando por defeito) podem ser 
+classificadas em duas dimensões: o tipo de estrutura da tarefa ou decisão organizacional que é suposto suportarem (dividida em decisões ou 
+tarefas estruturadas, semi-estruturadas ou não estruturadas) e o nível de gestão em que estas tarefas ou decisões se 
+enquadram. (nível operacional, tático ou estratégico)
+
+Normalmente os sistemas de processamento transacionais (SPT) são sistemas de nível operacional que suportam tarefas estruturadas. Sistemas
+de Gestão de Informação (SGI) suportam a gestáo tática (nível intermédio) sumarizando e criando relatórios de todos os Sistemas de Processamento
+Transacional (SPT) - ainda num ambiente estruturadas. Os Sistemas de Apoio à Decisão (SAD) acrescentam ferramentas analíticas aos Sistemas 
+de Gestão de Informação para avaliação de cenários "what-if", sendo esta uma abordagem semi-estruturada. Por fim Sistemas de Suporte Executivo (SSE) 
+referem-se a ferramentas de suporte à gestão de topo que contemplam tarefas normalmente não estruturadas de definição de estratégia.
+[Fonte: Information and Communication Technology for Competitive Intelligence Copyright 2004 Idea Group Inc.]
 
 
 Com base no ciclo de desenvolvimento de IC, percebe-se que uma grande parte da atenção está afeta à pesquisa e acesso a dados.
@@ -279,15 +308,81 @@ Os motores de pesquisa podem ser generalistas como Bing, Google, Yahoo por exemp
 No caso dos motores de pesquisa específicos, é possível que, nos de âmbito comercial, seja possível serem "alimentados" com opiniões dos próprios utilizadores após o 
 usufruto do produto ou serviço. Os dados agregados pelos utilizadores irão posteriormente servir quem os queira consultar (clientes, fornecedores, concorrentes, etc.). 
 
-Outsourcing de atividades de pesquisa:
+Ferramentas para Outsourcing de atividades de coleta:
+Parte das atividades de coleta de informação podem ser sub-contratadas a serviços ou ferramentas (automatizados) disponíveis na Internet.
+Uma forma destas formas passa pela utilização de bases de dados comerciais disponíveis online (Lexis-Nexis, Dow Jones ou Dialog) (Fonte: Vriens, D., Idea Group Inc, 2004 Consultado em 08/08/2017) Information and Communication Technology for Competitive Intelligence)
+Outra técnica usada para a recolha de informação na Internet são os robots (também conhecidos por bots) ou agentes. Na prática trata-se de programas de software capazes de 
+navegar na internet, seguir hiperligações, localizar e recolher informação. Existem inúmeros tipos de bots que permitem acelerar a 
+recolha de informação específica de páginas na Internet, lojas online, notícias, bolsa, etc. 
 
 
+Análise de texto:
+A assimilação de grandes quantidades de documentos/texto, nomeadamente disponível e proveniente da Internet, existem ferramentas que permitem
+fazer a análise e tratamento de texto. Por exemplo algoritmos de indexação automática para extração de conceitos chave de dados em formato 
+de texto. Estas ferramentas permitem tratar grandes volumes de texto, acelerando a identificação de dados relevantes.
+
+Monitorização de alterações na Internet:
+Um outro tipo de ferramentas para recolha de dados na internet são as que permitem monitorizar alterações de zonas específicas na Internet. Entre
+elas existem ferramentas de alerta, que monitorizam alterações a fóruns, grupos de discussão, notícias ou páginas na Internet. Os bots referidos
+previamente podem também ser usados nestas tarefas.
+
+Monitorização de comportamentos:
+A monitorização de comportamentos é uma atividade que é amplamente explorada para atividades de IC embora muitas vezes sem o conhecimento ou até
+autorização dos visados. Esta tarefa é realizada consultando os padrões de navegação, temas ou cliques visitados. Este tipo de ferramenta permite não só
+coletar esta informação para tratamento ulterior, como usá-la para condicionar a experiência do próprio utilizador enquanto na consulta aparentemente livre e não condicionada da Internet.
+
+
+
+
+O pequeno número (não exaustivo) de ferramentas enumeradas estão ligados à Internet. Inúmeras outras existem não só no âmbito da internet 
+e através dela acessíveis, como ferramentas personalizadas concebidas à medida das organizações que as desenvolvem e/ou adquirem.
+
+
+
+Como qualquer informação ou tecnologia, é sempre possível que seja usada com propósitos positivos ou negativos. A possibilidade de
+chegar diretamente a milhões de utilizadores através das redes sociais em curtos espaços de tempo tem-se mostrado ser uma forma eficiente de 
+influenciar massas, positiva ou negativamente.
+
+A tentativa de influência da opinião pública não surgiu com a Internet ou as redes sociais, no entanto estas vieram catalizar o âmbito (abrangência) e a
+velocidade de penetração na sociedade de uma forma sem precedentes. Alguns dos problemas emergentes desta nova realidade são a possibilidade de 
+cada indivíduo reencaminhar mensagens sem que haja filtragem de conteúdos, validação de factos ou enquadramento editorial. Qualquer cidadão
+sem habilitação específica, pode potencialmente chegar a tantos cidadãos como a Fox News, CNN ou o New York Times. (Fonte: Allcott H., Gentzkow M., Social Media and Fake News in the 2016 Election, Journal of Economic Perspectives—Volume 31, Number 2—Spring 2017—Pages 211–236, disponível em: https://web.stanford.edu/~gentzkow/research/fakenews.pdf)
+
+Recentemente, as eleições presidenciais dos E.U.A. (2016), foi um evento onde a utilização das redes sociais com o objetivo 
+de influenciar a opinião pública, se manifestou de forma muito significativa. Chengcheng et al. procederam ao estudo publicações relacionadas com
+as eleições nos E.U.A., em sítios com controlo editorial e nas redes sociais. O estudo envolveu a monitorização de vários milhões de contas e partilhas
+nas em várias redes sociais, incluído Facebook e Twitter. Concluíram que após o surgimento de uma notícia falsa, as contas controladas por bots (e não por humanos) têm um papel
+essencial nas primeiras partilhas. Mais, identificaram também que estes bots são programados para direcionar a partilha de notícias falsas para
+utilizadores com elevada influênica nas redes sociais de forma a aumentar o eco das mesmas.
+
+(Chengcheng, Giovanni, Onur, Alessandro, Filippo, 2017)
+(Fonte: The spread of fake news by social bots, disponível em: https://arxiv.org/abs/1707.07592 consultado em 10/08/2017)
+
+
+Com a análise realizada neste capitulo, considera-se claro que as Tecnologias de Informação vieram ajudar a massificar o conhecimento, tornando-o
+facilmente acessível não só a grandes organizações como ao cidadão comum. Por sua vez, a facilidade de acesso, quantidade e custo reduzido, subiu
+o acesso à informação e espírito crítico da sociedade em geral. Constatamos também que o volume e rapidez com que agora é possível difundir 
+informação, pode também servir objetivos menos nobres e assim influenciar grandes massas quase em tempo real.
+
+
+
+[Fonte: http://www.businessinsider.de/facebook-how-to-spot-fake-news-2017-4?r=US&IR=T]
 
 [Fonte: Information and Communication Technology for Competitive Intelligence - https://books.google.de/books?id=y0i3LNsavLAC&pg=PA6&lpg=PA6&dq=it+contributes+to+competitive+intelligence&source=bl&ots=MyJ9KVSWWt&sig=HjNeVJj51EfWp-WrrxDSpT002Oo&hl=en&sa=X&redir_esc=y#v=onepage&q=it%20contributes%20to%20competitive%20intelligence&f=false]
 
 
-Não Esquecer: notícias falsas. (pessoas pagas para produção das mesmas, automatismos nas redes sociais, etc.) são uma variável importante que
-cada vez mais é necessário ter em conta no ciclo de IC.
+
+
+Algoritmos determinam o preço dos combustíveis a publicar para o público/utilizadores. Em simultâneo, outros algoritmos tentam proteger os 
+consumidores dos preços ajustado spelas aplicações das cadeias de distribuição / postos de combustível
+Fontes:
+http://www.itinsight.pt/news/insight/o-preco-inflacionado-da-informacao-perfeita
+http://blogs.gartner.com/andrew_white/2017/05/09/the-inflated-price-of-perfect-information/
+The Morning Ledger: To Set Prices, Stores Turn to Algorithms
+https://blogs.wsj.com/cfo/2017/05/09/the-morning-ledger-to-set-prices-stores-turn-to-algorithms/
+Why Do Gas Station Prices Constantly Change? Blame the Algorithm
+https://www.wsj.com/articles/why-do-gas-station-prices-constantly-change-blame-the-algorithm-1494262674 
+
 
 
 H1: As Tecnologias de Informação vieram ajudaram a massificar o conhecimento e com isso aumentar o espírito crítico da sociedade em geral.
